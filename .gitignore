@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data (29.7 MB download; fetch with: python scripts/01_load_eventlog.py --download)
+data/raw/*.xes.gz
+data/raw/*.xes
+
+# Full event log in Parquet is ~large; summary tables in data/processed/ are committed
+data/processed/eventlog.parquet
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+.claude/settings.local.json
+~$*.xlsx
+
+# Large row-level intermediates (rebuilt by scripts 02 and 04)
+data/processed/work_sessions.parquet
+data/processed/case_metrics.csv
+
+# Case Pack HTML uses local file links; the PDF is the deliverable
+deliverables/BA_Case_Pack.html
+
+# Release archive
+*.zip

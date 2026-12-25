@@ -1,0 +1,6 @@
+segment,owner,total_days,pct_of_cycle_time,median_days_per_case
+A Created -> first offer sent (Meridian: completion and offer),Meridian,24290.0,7.8,0.86
+B Offer sent -> offer returned (customer: decide and sign),Customer,169932.0,54.5,7.79
+C Waiting for missing documents (customer: incomplete loop),Customer,69974.0,22.4,0.97
+"D Validation and decision, excluding C (Meridian)",Meridian,47833.0,15.3,2.1
+"Total, accepted loans",,312029.0,100.0,14.82

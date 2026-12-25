@@ -1,0 +1,5 @@
+loss_stage,cases,pct_of_cancelled,pct_of_all_cases
+"Offer sent, never returned",9362,89.8,29.7
+Waiting for missing documents,876,8.4,2.8
+Before offer sent,110,1.1,0.3
+In validation after return,83,0.8,0.3

@@ -1,0 +1,5 @@
+metric,value
+denied_cases,3752.0
+denied_after_return_pct,94.2
+denied_with_incomplete_loop_pct,36.1
+denied_median_cycle_days,14.09

@@ -1,0 +1,6 @@
+stage,cases,pct_of_created,pct_of_previous,lost_from_previous,pct_lost_from_previous
+1 Application created,31509,100.0,100.0,0,0.0
+2 Offer created,31509,100.0,100.0,0,0.0
+3 Offer sent to customer,31362,99.5,99.5,147,0.5
+4 Offer returned by customer,21768,69.1,69.4,9594,30.6
+5 Accepted loan (A_Pending),17228,54.7,79.1,4540,20.9

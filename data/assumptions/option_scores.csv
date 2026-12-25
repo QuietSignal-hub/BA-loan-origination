@@ -1,0 +1,6 @@
+criterion,weight_pct,A,B,C,rationale
+Value: gaps closed (GAP-01 to GAP-09),35,2,5,5,"A closes parts of GAP-01/02/03/04/09 by configuration only; B closes all nine; C closes all nine but adds scope beyond the problem"
+3-year cost,20,5,3,1,"Relative 3-year cost from option_costs.csv (base): A lowest, C highest"
+Time to first value,15,5,4,1,"A live in ~1.4 months; B delivers A's quick wins as Release 1 then builds; C needs ~12 months before any benefit"
+Delivery risk,15,5,3,1,"A is configuration; B is targeted builds on the current system; C is a platform replacement with migration"
+Regulatory and control fit,15,4,4,3,"A and B keep current credit and fraud controls; C requires re-validating all controls on a new platform"

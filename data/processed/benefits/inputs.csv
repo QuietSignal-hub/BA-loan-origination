@@ -1,0 +1,32 @@
+input,Pessimistic,Base,Optimistic,source
+cases_offer_sent,31362.0,31362.0,31362.0,funnel.csv
+closed_cases,31411.0,31411.0,31411.0,case_metrics
+accepted_loans,17228.0,17228.0,17228.0,case_metrics
+cancelled,10431.0,10431.0,10431.0,case_metrics
+kpi03_baseline_pct,69.41,69.41,69.41,kpi_baseline.csv
+kpi03_target_low_pct,71.13,71.13,71.13,best full month 2016 (kpi_baseline.csv)
+kpi03_target_high_pct,76.81,76.81,76.81,staff-created segment (kpi_by_segment.csv)
+late_return_accept_ratio,0.7593,0.7593,0.7593,accepted / returned for offers still out at day 14 (h03_return_curve.csv)
+cancelled_waiting_docs,876.0,876.0,876.0,dropoff_cancelled_by_stage.csv
+returned_accept_ratio,0.7914,0.7914,0.7914,accepted share of returned cases (case_metrics)
+returned_then_cancelled_pct,4.41,4.41,4.41,case_metrics
+avg_offered_amount_accepted_eur,18908.92,18908.92,18908.92,offers.parquet
+kpi05_baseline_pct,31.4,31.4,31.4,kpi_baseline.csv
+kpi05_target_low_pct,38.71,38.71,38.71,best full month 2016 (kpi_baseline.csv)
+kpi05_target_high_pct,52.65,52.65,52.65,limit-raise segment (kpi_by_segment.csv)
+excess_loop_staff_hours,5752.1,5752.1,5752.1,extra staff minutes in looped cases vs no-loop cases (h01_incomplete_loops.csv)
+cycle_accepted_baseline_days,14.82,14.82,14.82,kpi_baseline.csv
+cycle_accepted_target_low_days,13.1,13.1,13.1,best full month 2016
+cycle_accepted_target_high_days,11.14,11.14,11.14,accepted loans with no incomplete loop (h01)
+kpi03_target_pct,71.13,73.97,76.81,data-anchored target
+kpi05_target_pct,38.71,45.68,52.65,data-anchored target
+cycle_accepted_target_days,13.1,12.12,11.14,data-anchored target
+contribution_pct,2.0,3.0,4.0,SIMULATED (assumptions)
+payout_pct,90.0,95.0,98.0,SIMULATED (assumptions)
+discount_rate_pct,10.0,8.0,6.0,SIMULATED (assumptions)
+ramp_months,4.0,3.0,2.0,SIMULATED (assumptions)
+r1_share_return_pct,30.0,40.0,50.0,SIMULATED (assumptions)
+r1_share_loop_pct,20.0,30.0,40.0,SIMULATED (assumptions)
+staff_cost_eur_h,35.0,45.0,55.0,SIMULATED (assumptions)
+one_time_cost_eur,954940.0,679560.0,482080.0,SIMULATED (assumptions)
+annual_run_cost_eur,342280.0,204106.0,112704.0,SIMULATED (assumptions)

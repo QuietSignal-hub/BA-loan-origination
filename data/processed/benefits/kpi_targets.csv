@@ -1,0 +1,6 @@
+kpi,baseline,target_base,basis,change
+KPI-01 Conversion rate %,54.85,58.76,Projected from additional accepted loans,3.91
+KPI-02 Cancellation rate %,33.21,28.28,Projected: recovered returns no longer cancelled,-4.93
+KPI-03 Offer return rate %,69.41,73.97,Midpoint of best month and staff-created level,4.56
+KPI-05 First-time-complete rate %,31.4,45.68,Midpoint of best month and limit-raise level,14.28
+"Cycle time median, accepted loans (days)",14.82,12.12,Midpoint of best month and no-loop accepted loans,-2.7

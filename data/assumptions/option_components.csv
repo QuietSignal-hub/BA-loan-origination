@@ -1,0 +1,25 @@
+option,component,change_ref,person_days,notes
+A,Default offer channel switched to online; post on request (configuration and letter templates),TB-01,15,Online return already supported (INT-06)
+A,Document checklist by application type and loan goal (content and e-mail template),TB-02,20,
+A,Reminder e-mails from existing workflow notifications (day 3/7/14) and pre-cancel notice (day 25),TB-03,25,E-mail only
+A,Follow-up call script; queue sorted by offer age,TB-03,15,
+A,Cancellation-reason and missing-item picklists,TB-07,20,
+A,Testing UAT and release,ALL,25,
+B,Default offer channel switched to online; post on request (configuration and letter templates),TB-01,15,Included from Option A
+B,Document checklist by application type and loan goal (content and e-mail template),TB-02,20,Included from Option A
+B,Reminder e-mails from existing workflow notifications (day 3/7/14) and pre-cancel notice (day 25),TB-03,25,Included from Option A
+B,Follow-up call script; queue sorted by offer age,TB-03,15,Included from Option A
+B,Cancellation-reason and missing-item picklists,TB-07,20,Included from Option A
+B,Testing UAT and release (Release 1),ALL,25,Included from Option A
+B,E-signature integration (vendor API; offer documents; signing status events),TB-01,120,
+B,Customer portal: document upload with checklist and missing-items list,TB-02,160,
+B,Automated completeness pre-check before validation,TB-02,60,
+B,Reminder cadence engine with consent check and SMS channel,TB-03,60,
+B,Risk-ranked follow-up work queue,TB-03,50,
+B,Case owner assignment and workload-based allocation,TB-04,60,
+B,Online fast-track: same-day call-back task for online submissions,TB-05,30,
+B,New data fields and events; Power BI KPI dashboard and offer-age alerts,TB-07,60,
+B,Integration and regression testing; security and privacy review; UAT,ALL,100,
+C,SaaS digital lending platform implementation and configuration,ALL,900,Vendor and internal effort
+C,Data migration and integration (core banking; credit bureau; fraud; document store),ALL,400,
+C,Testing; UAT; parallel run; decommissioning of current system,ALL,300,

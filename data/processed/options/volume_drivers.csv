@@ -1,0 +1,6 @@
+driver,value,source
+applications_per_year,31509,cases in 2016 log
+offers_created_per_year,42995,O_Create Offer events
+offers_sent_per_year,41733,offers with an O_Sent event
+reminders_per_year,72296,"applications with offer still not returned at day 3, 7, 14 and 25 (h03_return_curve.csv)"
+staff_to_train,148,staff with work sessions in the log

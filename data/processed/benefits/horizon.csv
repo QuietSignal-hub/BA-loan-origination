@@ -1,0 +1,11 @@
+case,years,benefits_eur,costs_eur,npv_eur,roi_pct,payback_month
+Option B (base),3,1934124,1240852,540263,55.9,20.0
+Option B (base),5,3367800,1649064,1292337,104.2,20.0
+Option A only (base),3,775115,135030,554001,474.0,8.0
+Option A only (base),5,1322255,150630,943832,777.8,8.0
+Option B (pessimistic),3,487465,1896210,-1323200,-74.3,
+Option B (pessimistic),5,859473,2580770,-1536152,-66.7,
+Option A only (pessimistic),3,142770,199095,-68736,-28.3,
+Option A only (pessimistic),5,245053,229695,-19896,6.7,55.0
+Increment B over A (base),3,1159009,1105822,-13738,,
+Increment B over A (base),5,2045545,1498434,348505,,

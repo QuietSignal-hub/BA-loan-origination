@@ -1,0 +1,99 @@
+source,target,frequency,median_hours,mean_hours
+O_Create Offer,O_Created,42995,0.0,0.0
+O_Created,O_Sent (mail and online),36212,0.01,0.44
+A_Accepted,O_Create Offer,31509,0.05,2.63
+A_Concept,A_Accepted,31509,20.72,34.03
+START,A_Create Application,31509,,
+O_Sent (mail and online),A_Complete,30912,0.0,0.0
+A_Validating,O_Returned,21543,0.01,1.0
+A_Submitted,A_Concept,20423,0.02,1.13
+A_Create Application,A_Submitted,20423,0.0,0.0
+A_Complete,A_Validating,18541,170.4,211.51
+O_Accepted,A_Pending,17228,0.0,0.0
+O_Cancelled,END,14708,,
+A_Incomplete,A_Validating,14333,23.25,60.1
+O_Returned,A_Incomplete,14054,25.94,48.17
+A_Pending,END,12792,,
+A_Create Application,A_Concept,11086,0.0,0.0
+A_Cancelled,O_Cancelled,10270,0.0,0.0
+A_Validating,A_Incomplete,8912,4.6,25.1
+A_Complete,A_Cancelled,8034,736.46,656.29
+A_Validating,O_Accepted,7144,6.01,22.14
+O_Returned,O_Accepted,5290,26.35,49.16
+A_Incomplete,O_Accepted,4781,89.92,141.19
+A_Pending,O_Cancelled,4436,0.0,0.0
+O_Cancelled,O_Cancelled,4429,0.0,0.31
+A_Complete,O_Create Offer,4135,98.41,173.34
+O_Created,O_Create Offer,3913,0.01,1.36
+A_Denied,O_Refused,3720,0.0,0.0
+O_Refused,END,3719,,
+O_Sent (mail and online),A_Validating,3250,160.26,183.13
+O_Sent (mail and online),O_Sent (mail and online),3111,0.0,0.0
+O_Returned,A_Denied,2255,53.11,75.18
+O_Created,O_Sent (online only),1920,0.0,0.53
+A_Incomplete,O_Create Offer,1704,5.04,44.7
+O_Returned,A_Validating,1453,2.49,33.4
+A_Incomplete,O_Returned,1169,0.04,31.15
+A_Validating,A_Denied,1117,21.39,49.64
+O_Sent (mail and online),A_Cancelled,1038,736.21,662.93
+O_Refused,O_Refused,975,0.0,0.0
+O_Sent (online only),A_Validating,852,45.83,96.36
+O_Created,O_Cancelled,760,0.01,2.48
+O_Cancelled,O_Create Offer,753,0.03,20.66
+A_Incomplete,A_Cancelled,738,165.58,330.27
+O_Sent (mail and online),O_Create Offer,675,74.72,159.58
+A_Complete,O_Cancelled,470,0.05,51.31
+O_Sent (online only),A_Complete,450,0.0,0.0
+O_Sent (mail and online),O_Cancelled,387,0.01,18.95
+O_Cancelled,A_Validating,347,165.99,195.27
+O_Cancelled,O_Sent (mail and online),338,0.0,0.59
+O_Sent (online only),O_Returned,272,23.5,56.4
+O_Cancelled,A_Cancelled,260,0.09,277.38
+O_Sent (mail and online),O_Returned,251,113.64,123.87
+A_Incomplete,A_Denied,191,5.09,48.67
+A_Cancelled,END,161,,
+O_Sent (online only),O_Create Offer,154,27.66,124.95
+O_Sent (online only),A_Cancelled,134,733.65,594.19
+O_Created,A_Cancelled,119,0.33,158.15
+A_Complete,A_Denied,109,69.94,132.48
+O_Returned,O_Create Offer,101,22.34,52.74
+A_Incomplete,O_Cancelled,97,21.02,107.88
+O_Sent (online only),O_Sent (online only),85,0.0,0.0
+O_Returned,A_Cancelled,74,73.33,173.06
+O_Returned,O_Returned,65,3.81,27.63
+A_Validating,O_Create Offer,51,19.24,42.15
+O_Sent (mail and online),A_Incomplete,42,4.87,26.86
+A_Complete,O_Sent (mail and online),41,0.01,2.38
+O_Created,A_Validating,36,119.46,129.12
+A_Validating,A_Cancelled,34,15.86,41.11
+O_Cancelled,A_Denied,33,0.03,23.37
+A_Denied,END,33,,
+O_Sent (online only),O_Cancelled,31,0.01,56.13
+A_Complete,END,30,,
+A_Incomplete,END,29,,
+O_Created,A_Denied,26,0.16,2.95
+O_Sent (online only),A_Incomplete,22,44.72,45.16
+O_Sent (mail and online),END,20,,
+O_Sent (mail and online),A_Denied,16,61.55,153.95
+O_Cancelled,A_Incomplete,13,3.94,31.88
+O_Sent (online only),END,12,,
+O_Cancelled,O_Sent (online only),11,0.0,0.01
+O_Returned,O_Cancelled,11,3.16,168.3
+O_Created,A_Incomplete,9,0.77,18.04
+O_Sent (online only),O_Accepted,8,25.98,99.78
+A_Validating,O_Cancelled,7,20.66,30.17
+A_Incomplete,O_Sent (online only),6,1.44,1.59
+O_Sent (online only),A_Denied,5,2.59,8.43
+O_Cancelled,O_Returned,5,141.73,154.26
+O_Sent (mail and online),O_Accepted,4,142.13,166.33
+A_Validating,A_Validating,4,0.01,0.01
+A_Incomplete,O_Sent (mail and online),4,4.86,26.15
+A_Validating,END,3,,
+A_Incomplete,A_Incomplete,3,0.03,0.03
+O_Returned,END,2,,
+A_Complete,O_Sent (online only),2,0.01,0.01
+O_Sent (online only),O_Sent (mail and online),1,0.0,0.0
+O_Cancelled,O_Accepted,1,21.19,21.19
+O_Sent (mail and online),O_Sent (online only),1,0.01,0.01
+O_Refused,A_Denied,1,0.03,0.03
+A_Validating,O_Sent (online only),1,0.12,0.12

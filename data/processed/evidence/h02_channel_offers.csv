@@ -1,0 +1,5 @@
+channel,scope,offers,pct_returned,pct_accepted,median_days_to_return,p90_days_to_return,median_offered_amount,mean_offer_seq_in_case
+mail and online,All offers sent,39707,56.1,41.0,7.19,15.93,15000.0,1.33
+online only,All offers sent,2026,51.0,45.9,1.76,8.83,17450.0,2.2
+mail and online,First offer in case,30121,59.2,43.0,7.59,15.95,15000.0,1.0
+online only,First offer in case,447,49.2,42.7,1.3,11.83,16500.0,1.0

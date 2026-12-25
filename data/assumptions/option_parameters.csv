@@ -1,0 +1,4 @@
+option,name,scrum_teams,training_hours_per_staff,support_param,has_esign,has_sms,has_portal,has_subscription,lead_time_months,lead_time_basis
+A,Process and configuration quick wins,1,3,A-31,0,0,0,0,0.5,"Approvals and content sign-off (SIMULATED)"
+B,Digital offer and document hub (A + targeted build),1,6,A-25,1,1,1,0,1.5,"E-signature vendor selection and contract (SIMULATED)"
+C,Replace with SaaS digital lending platform,2,24,A-32,0,0,0,1,6.0,"Platform procurement, due diligence and vendor onboarding (SIMULATED)"

@@ -1,0 +1,5 @@
+outcome,cases,pct
+"Pending (accepted, awaiting payout)",17228,54.7
+Cancelled,10431,33.1
+Denied by institute,3752,11.9
+No end state (open at extract),98,0.3

@@ -1,0 +1,83 @@
+// ============================================================================
+// Meridian Consumer Finance (fictional): loan origination baseline dashboard
+// DAX measures. Create a table "_Measures" (Enter data, one blank column) and add each measure to it.
+// Data: powerbi/data/*.csv exported by scripts/09_powerbi_export.py (BPI Challenge 2017 event log).
+// Expected values (no filters) are listed so the model can be checked against kpi_baseline.csv.
+// ============================================================================
+
+// ---------- Volumes ----------
+Applications = COUNTROWS ( fact_case )                                              // 31,509
+Closed Applications = CALCULATE ( [Applications], fact_case[closed] = TRUE () )      // 31,411
+Accepted Loans = SUM ( fact_case[is_accepted] )                                     // 17,228
+Cancelled Applications = SUM ( fact_case[is_cancelled] )                            // 10,431
+Denied Applications = SUM ( fact_case[is_denied] )                                  // 3,752
+Offers Sent = CALCULATE ( COUNTROWS ( fact_offer ), fact_offer[channel] <> "not sent" )   // 41,733
+
+// ---------- KPI-01 to KPI-05: rates ----------
+KPI-01 Conversion Rate = DIVIDE ( [Accepted Loans], [Closed Applications] )          // 54.85%
+KPI-02 Cancellation Rate = DIVIDE ( [Cancelled Applications], [Closed Applications] ) // 33.21%
+Denial Rate = DIVIDE ( [Denied Applications], [Closed Applications] )                // 11.94%
+
+KPI-03 Offer Return Rate =
+DIVIDE (
+    CALCULATE ( [Applications], fact_case[offer_returned] = TRUE () ),
+    CALCULATE ( [Applications], NOT ISBLANK ( fact_case[days_to_first_offer] ) )
+)                                                                                    // 69.41%
+
+KPI-04 Offer Acceptance Rate =
+DIVIDE (
+    CALCULATE ( SUM ( fact_offer[is_accepted] ), fact_offer[channel] <> "not sent" ),
+    [Offers Sent]
+)                                                                                    // 41.28%
+
+KPI-05 First Time Complete Rate =
+DIVIDE (
+    SUM ( fact_case[first_time_complete] ),
+    CALCULATE ( [Applications], fact_case[validated] = TRUE () )
+)                                                                                    // 31.40%
+
+Incomplete Loop Share =
+DIVIDE ( CALCULATE ( [Applications], fact_case[n_incomplete] > 0 ), [Applications] ) // 47.61%
+
+// ---------- KPI-06 to KPI-09: time and effort ----------
+KPI-06 Cycle Time Median (days) =
+CALCULATE ( MEDIAN ( fact_case[cycle_days] ), fact_case[closed] = TRUE () )         // 19.07
+
+KPI-06 Cycle Time P90 (days) =
+CALCULATE ( PERCENTILE.INC ( fact_case[cycle_days], 0.9 ), fact_case[closed] = TRUE () )  // 34.99
+
+Cycle Time Median Accepted (days) =
+CALCULATE ( MEDIAN ( fact_case[cycle_days] ), fact_case[is_accepted] = 1 )          // 14.82
+
+KPI-07 Time to First Offer Median (days) = MEDIAN ( fact_case[days_to_first_offer] )  // 0.93
+
+KPI-08 Touches per Case Median =
+CALCULATE ( MEDIAN ( fact_case[touches] ), fact_case[closed] = TRUE () )            // 7
+
+KPI-09 Work Share of Cycle Time =
+DIVIDE (
+    CALCULATE ( SUM ( fact_case[work_minutes] ), fact_case[closed] = TRUE () ) / 1440,
+    CALCULATE ( SUM ( fact_case[cycle_days] ), fact_case[closed] = TRUE () )
+)                                                                                    // 0.14%
+
+Staff Work Minutes per Case =
+CALCULATE ( AVERAGE ( fact_case[work_minutes] ), fact_case[closed] = TRUE () )      // 45.13
+
+Median Days Offer to Return = MEDIAN ( fact_case[days_offer_to_return] )             // 7.83
+
+// ---------- Offer channel (H-02) ----------
+Offer Median Days to Return = MEDIAN ( fact_offer[days_to_return] )
+Offer Return Rate = DIVIDE ( SUM ( fact_offer[is_returned] ), COUNTROWS ( fact_offer ) )
+
+// ---------- Target comparison (to-be) ----------
+// kpi_targets has one row per KPI with baseline, provisional_target and target_basis.
+Selected Baseline = SELECTEDVALUE ( kpi_targets[baseline] )
+Selected Target = SELECTEDVALUE ( kpi_targets[provisional_target] )
+Gap to Target =
+VAR b = [Selected Baseline]
+VAR t = [Selected Target]
+RETURN IF ( SELECTEDVALUE ( kpi_targets[better] ) = "higher", t - b, b - t )
+
+// ---------- Auto-cancel (F-02) ----------
+Lost: Offer Never Returned =
+CALCULATE ( [Applications], fact_case[loss_stage] = "Offer sent, never returned" )   // 9,362

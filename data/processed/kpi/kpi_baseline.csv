@@ -1,0 +1,15 @@
+kpi,definition,objective,better,baseline,best_month,best_month_value,worst_month_value
+KPI-01 Conversion rate %,Closed cases ending in A_Pending ÷ closed cases,OBJ-01,higher,54.85,2016-06,57.45,53.1
+KPI-02 Cancellation rate %,Closed cases ending in A_Cancelled ÷ closed cases,OBJ-02,lower,33.21,2016-06,31.39,35.42
+KPI-03 Offer return rate %,Cases with ≥1 O_Returned ÷ cases with ≥1 offer sent,OBJ-02,higher,69.41,2016-05,71.13,67.91
+KPI-04 Offer acceptance rate %,Offers whose final status is O_Accepted ÷ offers sent,OBJ-01,higher,41.28,2016-08,43.74,36.63
+KPI-05 First-time-complete rate %,Validated cases with no A_Incomplete ÷ validated cases,OBJ-03,higher,31.4,2016-03,38.71,27.8
+KPI-06 Cycle time median (days),"Application created → A_Pending / A_Denied / A_Cancelled, closed cases",OBJ-04,lower,19.07,2016-05,16.91,21.7
+KPI-06 Cycle time P90 (days),90th percentile of the same,OBJ-04,lower,34.99,2016-03,32.7,43.01
+KPI-07 Time to first offer median (days),Application created → first O_Sent,OBJ-04,lower,0.93,2016-03,0.61,1.68
+KPI-08 Touches per case median,"Staff work sessions (start or resume of a W_ item, excl. User_1) per closed case",OBJ-05,lower,7.0,2016-08,6.0,8.0
+KPI-09 Work share of cycle time %,"Total staff work time ÷ total cycle time, closed cases","OBJ-04, OBJ-05",higher,0.14,2016-05,0.18,0.11
+Cases with incomplete loop %,Cases with ≥1 A_Incomplete ÷ all cases,OBJ-03,lower,47.61,2016-03,41.48,50.22
+Denial rate %,Closed cases ending in A_Denied ÷ closed cases,context,n/a,11.94,,,
+"Cycle time median, accepted loans (days)",Created → A_Pending,OBJ-04,lower,14.82,2016-01,13.1,16.82
+Staff work minutes per case (mean),Sum of staff work-session minutes per closed case,OBJ-05,lower,45.13,2016-08,35.71,55.28

@@ -1,0 +1,9 @@
+work_item,lane
+W_Handle leads,Loan Officer
+W_Complete application,Loan Officer
+W_Shortened completion,Loan Officer
+W_Call after offers,Loan Officer
+W_Validate application,Validator
+W_Call incomplete files,Validator
+W_Assess potential fraud,Fraud
+W_Personal Loan collection,Out of scope

@@ -1,0 +1,8 @@
+metric,value
+distinct_variants,2630.0
+cases,31509.0
+top1_pct,16.17
+top5_cum_pct,40.13
+top10_cum_pct,56.71
+variants_with_one_case,1835.0
+pct_cases_in_singleton_variants,5.82

@@ -1,0 +1,7 @@
+id,parameter,unit,pessimistic,base,optimistic,basis
+A-40,Net lifetime contribution per paid-out loan,% of offered amount,2.0,3.0,4.0,"SIMULATED for portfolio purposes: margin after funding cost, expected credit loss and servicing cost over the loan life"
+A-41,Share of accepted loans (A_Pending) that pay out,%,90,95,98,"SIMULATED: A_Pending is accepted and awaiting payout; some customers still drop out"
+A-42,Discount rate for NPV,% per year,10,8,6,"SIMULATED: indicative cost of capital"
+A-43,Adoption ramp after each release,months to full benefit,4,3,2,"SIMULATED: staff and customer adoption"
+A-44,Share of offer-return uplift delivered by Release 1 (rest by R2),%,30,40,50,"SIMULATED: R1 = digital default + e-mail reminders + pre-cancel notice; R2 = e-sign + SMS + risk queue + call-back"
+A-45,Share of incomplete-loop reduction delivered by Release 1 (rest by R3),%,20,30,40,"SIMULATED: R1 = checklist e-mail + reason codes; R3 = portal upload + automated pre-check"

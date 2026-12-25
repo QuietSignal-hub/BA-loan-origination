@@ -1,0 +1,11 @@
+segment,n,mean,median,p25,p75,p90
+1 Created -> accepted for processing (A_Accepted),31509,1.45,0.88,0.01,1.86,3.2
+2 Created -> first offer sent,31362,1.58,0.93,0.01,1.92,3.58
+3 First offer sent -> first offer returned,21768,10.0,7.83,5.94,12.15,18.57
+4 First return -> decision (accepted loans),17228,6.84,4.91,1.92,8.28,15.99
+"5 Created -> decision, all closed cases",31411,21.85,19.07,11.33,31.49,34.99
+5a Created -> A_Pending,17228,18.11,14.82,10.23,22.74,32.87
+5b Created -> A_Denied,3752,16.74,14.09,10.05,20.81,29.53
+5c Created -> A_Cancelled,10431,29.86,31.61,30.65,33.26,38.61
+6 Last offer sent -> A_Cancelled,10321,26.99,30.67,30.48,30.82,30.91
+7 A_Incomplete -> next A_Validating (documents back),16939,2.86,1.01,0.25,3.08,6.99

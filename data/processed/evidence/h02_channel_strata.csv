@@ -1,0 +1,17 @@
+ApplicationType,amount_quartile,channel,offers,pct_returned,pct_accepted,median_days_to_return
+Limit raise,Q1 lowest,mail and online,314,66.9,57.6,6.97
+Limit raise,Q1 lowest,online only,9,77.8,77.8,0.04
+Limit raise,Q2,mail and online,986,75.4,66.5,6.89
+Limit raise,Q2,online only,48,64.6,56.2,2.1
+Limit raise,Q3,mail and online,1140,78.9,67.1,6.92
+Limit raise,Q3,online only,58,75.9,69.0,0.87
+Limit raise,Q4 highest,mail and online,1162,78.1,66.4,6.95
+Limit raise,Q4 highest,online only,63,63.5,58.7,1.06
+New credit,Q1 lowest,mail and online,9791,50.7,34.3,7.08
+New credit,Q1 lowest,online only,350,42.3,36.3,1.81
+New credit,Q2,mail and online,11480,54.5,40.8,7.19
+New credit,Q2,online only,520,49.0,44.0,1.8
+New credit,Q3,mail and online,7906,56.4,41.1,7.75
+New credit,Q3,online only,471,55.0,51.2,1.85
+New credit,Q4 highest,mail and online,6928,55.3,38.0,7.8
+New credit,Q4 highest,online only,507,49.1,43.6,1.7

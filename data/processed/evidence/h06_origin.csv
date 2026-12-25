@@ -1,0 +1,5 @@
+origin,cases,pct_offer_returned,pct_accepted,pct_cancelled,pct_denied,pct_first_time_complete,median_days_to_first_offer,median_days_offer_to_return,median_cycle_days,pct_limit_raise,median_requested_amount
+Online form,20423,65.4,49.5,37.2,13.3,30.0,1.34,7.95,21.67,0.0,13000.0
+Staff-created,11086,76.8,64.7,25.8,9.5,33.6,0.01,7.17,15.76,30.6,12250.0
+"Online form, New credit only",20423,65.4,49.5,37.2,13.3,30.0,1.34,7.95,21.67,0.0,13000.0
+"Staff-created, New credit only",7697,74.4,60.9,28.2,10.9,24.3,0.01,7.73,16.89,0.0,10000.0

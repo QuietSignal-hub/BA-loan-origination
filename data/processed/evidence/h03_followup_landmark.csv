@@ -1,0 +1,9 @@
+landmark_day,group,cases,pct_eventually_returned,pct_accepted
+3,called by day L,298,55.7,43.3
+3,not called by day L,29650,69.4,54.9
+5,called by day L,20402,67.5,53.4
+5,not called by day L,7064,68.4,53.3
+7,called by day L,18133,58.9,46.0
+7,not called by day L,2961,61.2,46.9
+10,called by day L,13734,46.4,36.0
+10,not called by day L,2063,47.8,35.7

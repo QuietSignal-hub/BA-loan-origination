@@ -1,0 +1,13 @@
+metric,value
+events,1202267
+cases,31509
+distinct_activities,26
+distinct_resources,149
+offers,42995
+first_event,2016-01-01T09:51:15.304000+00:00
+last_event,2017-02-01T14:11:03.499000+00:00
+first_case_start,2016-01-01T09:51:15.304000+00:00
+last_case_start,2016-12-31T21:37:53.216000+00:00
+events_per_case_mean,38.16
+events_per_case_median,35.0
+source_md5,10b37a2f78e870d78406198403ff13d2

@@ -1,0 +1,16 @@
+metric,value
+stories,44
+points,234
+must_points,180
+r1,48
+r2,71
+r3,115
+sprints,10
+rtm_rows,71
+fr_tested,30
+tests,36
+edge_tests,15
+epics,8
+velocity,24
+fr,30
+nfr,15

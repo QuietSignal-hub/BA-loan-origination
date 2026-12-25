@@ -1,0 +1,27 @@
+activity_type,concept:name,events,cases,has_trailing_space_in_source
+Application state,A_Validating,38816,21870,False
+Application state,A_Accepted,31509,31509,False
+Application state,A_Concept,31509,31509,False
+Application state,A_Create Application,31509,31509,False
+Application state,A_Complete,31362,31362,False
+Application state,A_Incomplete,23055,15003,False
+Application state,A_Submitted,20423,20423,False
+Application state,A_Pending,17228,17228,False
+Application state,A_Cancelled,10431,10431,False
+Application state,A_Denied,3753,3752,False
+Offer state,O_Create Offer,42995,31509,False
+Offer state,O_Created,42995,31509,False
+Offer state,O_Sent (mail and online),39707,31050,False
+Offer state,O_Returned,23305,21768,False
+Offer state,O_Cancelled,20898,15682,False
+Offer state,O_Accepted,17228,17228,False
+Offer state,O_Refused,4695,3720,False
+Offer state,O_Sent (online only),2026,1800,False
+Workflow item,W_Validate application,209496,21870,False
+Workflow item,W_Call after offers,191092,31362,False
+Workflow item,W_Call incomplete files,168529,15003,False
+Workflow item,W_Complete application,148900,31509,False
+Workflow item,W_Handle leads,47264,20423,False
+Workflow item,W_Assess potential fraud,3282,303,False
+Workflow item,W_Shortened completion,238,74,True
+Workflow item,W_Personal Loan collection,22,2,False

@@ -1,0 +1,7 @@
+criterion,weight_pct,A,B,C
+Value: gaps closed (GAP-01 to GAP-09),35,2.0,5.0,5.0
+3-year cost,20,5.0,3.0,1.0
+Time to first value,15,5.0,4.0,1.0
+Delivery risk,15,5.0,3.0,1.0
+Regulatory and control fit,15,4.0,4.0,3.0
+Weighted total (out of 5),100,3.8,4.0,2.7

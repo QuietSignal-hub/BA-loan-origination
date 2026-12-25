@@ -1,0 +1,31 @@
+metric,value,unit,definition
+cases_total,31509.0,cases,All applications in the log
+cases_submitted_online,20423.0,cases,Reached A_Submitted (online form)
+pct_submitted_online,64.8,%,
+cases_created_by_staff,11086.0,cases,No A_Submitted; created by a staff user
+cases_offer_returned,21768.0,cases,Customer returned at least one offer (O_Returned)
+pct_offer_returned,69.1,%,
+cases_validated,21870.0,cases,Reached A_Validating
+cases_with_incomplete,15003.0,cases,At least one A_Incomplete
+pct_incomplete_of_all,47.6,%,
+pct_incomplete_of_validated,68.6,%,Share of validated cases that hit at least one incomplete-file loop
+pct_validated_first_time_complete,31.4,%,Validated cases with no A_Incomplete
+cases_multi_offer,8559.0,cases,More than one offer
+pct_multi_offer,27.2,%,
+cancelled_without_return,9472.0,cases,Cancelled and the customer never returned an offer
+pct_cancelled_without_return,90.8,%,Of cancelled cases
+system_user_event_share_pct,12.3,%,User_1 = online system account
+human_resources,148.0,users,Distinct staff user IDs (excludes system account)
+outcome_cases::Cancelled,10431.0,cases,
+outcome_pct::Cancelled,33.1,%,
+median_case_days::Cancelled,31.6,days,First to last event in case
+outcome_cases::Denied by institute,3752.0,cases,
+outcome_pct::Denied by institute,11.9,%,
+median_case_days::Denied by institute,14.1,days,First to last event in case
+outcome_cases::No end state (open at extract),98.0,cases,
+outcome_pct::No end state (open at extract),0.3,%,
+median_case_days::No end state (open at extract),27.0,days,First to last event in case
+"outcome_cases::Pending (accepted, awaiting payout)",17228.0,cases,
+"outcome_pct::Pending (accepted, awaiting payout)",54.7,%,
+"median_case_days::Pending (accepted, awaiting payout)",14.8,days,First to last event in case
+median_case_days::all,19.1,days,First to last event in case

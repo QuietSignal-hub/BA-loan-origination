@@ -1,0 +1,456 @@
+"Issue ID","Issue Type","Summary","Description","Priority","Story Points","Parent ID","Epic Name","Fix Version","Labels","Labels","Labels","Labels","Labels"
+"1","Epic","EP-01 Digital offer and e-signature","Send offers digitally by default and let customers e-sign them.
+
+To-be change: TB-01. Total story points: 34.","High","","","EP-01 Digital offer and e-signature","","EP-01","tb01","","",""
+"2","Epic","EP-02 Document checklist, upload and pre-check","Tell customers exactly what to send, let them upload it, and check completeness automatically.
+
+To-be change: TB-02. Total story points: 42.","High","","","EP-02 Document checklist, upload and pre-check","","EP-02","tb02","","",""
+"3","Epic","EP-03 Missing-items handling","Record what is missing and show it to the customer and contact center.
+
+To-be change: TB-06. Total story points: 13.","High","","","EP-03 Missing-items handling","","EP-03","tb06","","",""
+"4","Epic","EP-04 Reminders, follow-up and cancellation","Act on unreturned offers before the cancellation date.
+
+To-be change: TB-03. Total story points: 48.","High","","","EP-04 Reminders, follow-up and cancellation","","EP-04","tb03","","",""
+"5","Epic","EP-05 Case ownership and allocation","Give every case one named owner and balance workload.
+
+To-be change: TB-04. Total story points: 26.","High","","","EP-05 Case ownership and allocation","","EP-05","tb04","","",""
+"6","Epic","EP-06 Online fast-track","Give online applicants same-day human contact and a guided form.
+
+To-be change: TB-05. Total story points: 13.","High","","","EP-06 Online fast-track","","EP-06","tb05","","",""
+"7","Epic","EP-07 Data, MI and controls","Capture the data to manage the process and keep the fraud control.
+
+To-be change: TB-07. Total story points: 24.","High","","","EP-07 Data, MI and controls","","EP-07","tb07","","",""
+"8","Epic","EP-08 Non-functional and compliance enablers","Security, privacy, audit, accessibility, performance and resilience.
+
+To-be change: NFR. Total story points: 34.","High","","","EP-08 Non-functional and compliance enablers","","EP-08","nfr","","",""
+"100","Story","US-01 Send offers digitally by default","As a Loan Officer, I want new offers to go to the customer by e-mail link by default, so that customers can accept online straight away instead of waiting for post.
+
+h4. Acceptance criteria
+# *Given* an applicant with a valid e-mail address, *when* I send an offer, *then* the offer is sent by e-mail link and no postal offer is generated.
+# *Given* an applicant with no valid e-mail address, *when* I send an offer, *then* a postal offer is generated and the channel reason ""no e-mail"" is stored.
+
+h4. Traceability
+Requirements: FR-01, BRULE-02, DR-01
+UAT: TC-01, TC-02
+Planned: Sprint 01","High","5","1","","R1","US-01","moscow-must","r1","sprint-01","ep-01"
+"101","Story","US-02 Request a paper copy of an offer","As a Applicant, I want to ask for a paper copy of my offer, so that I can read it on paper if I prefer.
+
+h4. Acceptance criteria
+# *Given* an offer sent digitally, *when* the applicant or an agent requests a paper copy, *then* a postal copy is sent and the request and reason are logged.
+
+h4. Traceability
+Requirements: FR-05, BRULE-02, DR-01
+UAT: TC-02
+Planned: Sprint 02","Medium","3","1","","R1","US-02","moscow-should","r1","sprint-02","ep-01"
+"102","Story","US-03 Pre-contract information in every offer","As a Compliance Officer, I want every offer to contain the required pre-contract information from one template, so that we meet consumer-credit disclosure rules in every channel.
+
+h4. Acceptance criteria
+# *Given* any offer in any channel, *when* it is generated, *then* it contains all mandatory pre-contract fields from the approved template.
+# *Given* a template field is missing, *when* an offer is generated, *then* generation is blocked and an error is logged.
+
+h4. Traceability
+Requirements: FR-04, NFR-09
+UAT: TC-03
+Planned: Sprint 01","High","3","1","","R1","US-03","moscow-must","r1","sprint-01","ep-01"
+"103","Story","US-04 Generate a document checklist per application","As a Applicant, I want a clear list of the documents I need to send for my type of loan, so that I can send everything the first time.
+
+h4. Acceptance criteria
+# *Given* a New credit application for a car loan, *when* the application confirmation and offer messages are sent, *then* they include the checklist for New credit / Car from the rule table.
+# *Given* a business administrator changes a checklist rule, *when* the next application of that type is created, *then* the new checklist is used without a code release.
+
+h4. Traceability
+Requirements: FR-06, NFR-12, BRULE-07
+UAT: TC-01, TC-04, TC-28
+Planned: Sprint 01","High","5","2","","R1","US-04","moscow-must","r1","sprint-01","ep-02"
+"104","Story","US-05 Record missing-item reason codes","As a Validator, I want to pick the missing items from a list when I set a file to incomplete, so that the customer and my colleagues know exactly what is missing.
+
+h4. Acceptance criteria
+# *Given* a file under validation, *when* I set it to incomplete without choosing a reason code, *then* the system blocks the status change.
+# *Given* a file under validation, *when* I set it to incomplete with ""proof of income"", *then* the status changes and the reason code is stored on the incomplete event.
+
+h4. Traceability
+Requirements: FR-10, BRULE-14, DR-04
+UAT: TC-05, TC-07
+Planned: Sprint 01","High","3","3","","R1","US-05","moscow-must","r1","sprint-01","ep-03"
+"105","Story","US-06 Send reminder e-mails on days 3, 7 and 14","As a Applicant, I want a reminder if I have not yet accepted my offer, so that I do not forget and lose the loan.
+
+h4. Acceptance criteria
+# *Given* an offer sent on day 0 and not yet returned, *when* day 3, day 7 and day 14 are reached, *then* one reminder e-mail is sent on each of those days and logged as a contact attempt.
+# *Given* a customer with two offers sent on different days, *when* reminders are scheduled, *then* the schedule runs from the most recent offer sent.
+
+h4. Traceability
+Requirements: FR-13, BRULE-03, DR-05
+UAT: TC-08, TC-09
+Planned: Sprint 01","High","5","4","","R1","US-06","moscow-must","r1","sprint-01","ep-04"
+"106","Story","US-07 Stop reminders once the offer is resolved","As a Applicant, I want reminders to stop as soon as I have accepted or withdrawn, so that I am not chased after I have acted.
+
+h4. Acceptance criteria
+# *Given* a reminder due on day 7, *when* the offer was returned on day 6, *then* no reminder is sent on day 7 or later.
+# *Given* a reminder due on day 14, *when* the application was cancelled on day 10, *then* no reminder is sent.
+
+h4. Traceability
+Requirements: FR-13, BRULE-03
+UAT: TC-10, TC-13
+Planned: Sprint 01","High","3","4","","R1","US-07","moscow-must","r1","sprint-01","ep-04"
+"107","Story","US-08 Follow-up queue from day 7, oldest first","As a Loan Officer, I want a queue of offers not returned by day 7, oldest first, so that I call the customers most at risk of being cancelled.
+
+h4. Acceptance criteria
+# *Given* offers sent 5, 8 and 12 days ago, none returned, *when* I open the follow-up queue, *then* it shows the 12-day and 8-day offers in that order and not the 5-day offer.
+# *Given* an offer in the queue, *when* the customer returns it, *then* it leaves the queue within one refresh cycle.
+
+h4. Traceability
+Requirements: FR-16, BRULE-06
+UAT: TC-14
+Planned: Sprint 02","High","3","4","","R1","US-08","moscow-must","r1","sprint-02","ep-04"
+"108","Story","US-09 Record the outcome of each follow-up attempt","As a Loan Officer, I want to record the outcome of every follow-up call, so that we can see which follow-up works.
+
+h4. Acceptance criteria
+# *Given* a follow-up call, *when* I save the outcome ""voicemail"", *then* a contact attempt with channel, time, my ID and outcome is stored.
+# *Given* I try to close the call task, *when* no outcome was chosen, *then* the task cannot be closed.
+
+h4. Traceability
+Requirements: FR-17, DR-05
+UAT: TC-14
+Planned: Sprint 02","High","3","4","","R1","US-09","moscow-must","r1","sprint-02","ep-04"
+"109","Story","US-10 Pre-cancellation notice on day 25","As a Applicant, I want a warning before my application is cancelled, so that I can still act or ask for more time.
+
+h4. Acceptance criteria
+# *Given* an offer not returned by day 25 of its validity, *when* day 25 is reached, *then* a notice is sent stating the cancellation date and how to extend.
+# *Given* an offer returned on day 24, *when* day 25 is reached, *then* no notice is sent.
+
+h4. Traceability
+Requirements: FR-18, BRULE-05
+UAT: TC-11
+Planned: Sprint 02","High","3","4","","R1","US-10","moscow-must","r1","sprint-02","ep-04"
+"110","Story","US-11 Configure validity, reminder and extension periods","As a Business administrator, I want to change the offer validity, reminder days and extension length without a release, so that we can tune the process as we learn.
+
+h4. Acceptance criteria
+# *Given* the reminder days set to 3/7/14, *when* I change them to 2/7/14 in the admin screen, *then* offers sent after the change follow 2/7/14 and the change is audit-logged.
+# *Given* I enter a reminder day later than the validity period, *when* I save, *then* the change is rejected with a clear message.
+
+h4. Traceability
+Requirements: FR-20, NFR-12, BRULE-01, BRULE-03, BRULE-05
+UAT: TC-11, TC-28
+Planned: Sprint 02","High","5","4","","R1","US-11","moscow-must","r1","sprint-02","ep-04"
+"111","Story","US-12 Cancellation reason on every cancellation","As a Head of Consumer Lending, I want every cancellation to have a reason, so that we know why applicants are lost.
+
+h4. Acceptance criteria
+# *Given* an offer reaches the end of its validity without return, *when* the system cancels the application, *then* the reason ""no response"" is stored.
+# *Given* an agent cancels at the customer's request, *when* they cancel, *then* they must choose a reason code.
+
+h4. Traceability
+Requirements: FR-21, BRULE-05, DR-07
+UAT: TC-11, TC-13
+Planned: Sprint 02","High","2","4","","R1","US-12","moscow-must","r1","sprint-02","ep-04"
+"112","Story","US-13 Write new activities to the event log","As a Data analyst, I want every new activity written to the event log in the existing format, so that process mining and KPIs continue after go-live.
+
+h4. Acceptance criteria
+# *Given* a reminder is sent, *when* the event log is queried, *then* a C_Reminder_Sent event exists with case ID, timestamp (UTC, ms), resource and origin.
+# *Given* any new activity type, *when* it occurs, *then* no event is written without a case ID.
+
+h4. Traceability
+Requirements: FR-29, NFR-13, DR-11
+UAT: TC-09, TC-26
+Planned: Sprint 02","High","5","7","","R1","US-13","moscow-must","r1","sprint-02","ep-07"
+"113","Story","US-14 Consent check and opt-out for reminders","As a Compliance Officer, I want reminders to respect consent and opt-outs, so that we comply with privacy and marketing rules.
+
+h4. Acceptance criteria
+# *Given* a customer without SMS consent, *when* a reminder is due, *then* it is sent by e-mail, not SMS.
+# *Given* a customer opts out of SMS, *when* 24 hours have passed, *then* no further SMS is sent.
+# *Given* a reminder due at 22:30, *when* the send time is evaluated, *then* it is held until 08:00.
+
+h4. Traceability
+Requirements: NFR-08, BRULE-04, DR-06
+UAT: TC-16
+Planned: Sprint 03","High","5","8","","R2","US-14","moscow-must","r2","sprint-03","ep-08"
+"114","Story","US-15 Send reminders by SMS where consented","As a Applicant, I want reminders by text message if I agreed to that, so that I see them quickly on my phone.
+
+h4. Acceptance criteria
+# *Given* a customer with SMS consent, *when* a reminder is due, *then* it is sent by SMS and logged with channel SMS.
+# *Given* two reminders due on the same day, *when* they are evaluated, *then* only one message is sent that day.
+
+h4. Traceability
+Requirements: FR-14, BRULE-04, DR-05
+UAT: TC-16
+Planned: Sprint 05","Medium","8","4","","R2","US-15","moscow-should","r2","sprint-05","ep-04"
+"115","Story","US-16 E-sign an offer online","As a Applicant, I want to sign my loan offer online, so that I do not need to print, sign and post it.
+
+h4. Acceptance criteria
+# *Given* a digital offer, *when* I open the link, authenticate and sign, *then* the offer is signed with an advanced electronic signature and marked returned.
+# *Given* an expired offer, *when* I open the link, *then* I see that it has expired and how to contact Meridian.
+
+h4. Traceability
+Requirements: FR-02, NFR-09, NFR-05, BRULE-01, DR-02
+UAT: TC-01, TC-17
+Planned: Sprint 03","High","13","1","","R2","US-16","moscow-must","r2","sprint-03","ep-01"
+"116","Story","US-17 Record e-signature status events","As a Loan Officer, I want to see whether the customer has opened or signed the offer, so that I can target my follow-up.
+
+h4. Acceptance criteria
+# *Given* an offer sent for e-signature, *when* the customer opens it, *then* a ""viewed"" status with timestamp appears on the application.
+# *Given* the e-signature service is unavailable, *when* a status update fails, *then* the update is retried and an alert is raised after 5 minutes.
+
+h4. Traceability
+Requirements: FR-02, NFR-15, DR-02
+UAT: TC-17, TC-33
+Planned: Sprint 03","High","5","1","","R2","US-17","moscow-must","r2","sprint-03","ep-01"
+"117","Story","US-18 Withdraw other offers when one is signed","As a Applicant, I want my other offers withdrawn when I sign one, so that it is clear which loan I have taken.
+
+h4. Acceptance criteria
+# *Given* an application with two open offers, *when* the customer signs offer 2, *then* offer 1 is withdrawn (O_Cancelled) and the customer is notified.
+# *Given* an application with one open offer, *when* the customer signs it, *then* no withdrawal notice is sent.
+
+h4. Traceability
+Requirements: FR-03, BRULE-10
+UAT: TC-08
+Planned: Sprint 04","High","5","1","","R2","US-18","moscow-must","r2","sprint-04","ep-01"
+"118","Story","US-19 Risk-ranked follow-up queue","As a Loan Officer, I want the follow-up queue ordered by priority score, so that I spend my calls where they recover most loans.
+
+h4. Acceptance criteria
+# *Given* unreturned offers aged 8 days and 20 days with equal amounts, *when* the queue is ranked, *then* the 8-day offer ranks higher (day 7 to 14 band first).
+# *Given* two 9-day offers of 10,000 and 25,000, *when* the queue is ranked, *then* the 25,000 offer ranks higher.
+# *Given* any queued offer, *when* the daily snapshot runs, *then* its score and score components are stored.
+
+h4. Traceability
+Requirements: FR-15, BRULE-06, DR-10
+UAT: TC-15
+Planned: Sprint 04","High","8","4","","R2","US-19","moscow-must","r2","sprint-04","ep-04"
+"119","Story","US-20 Configure priority-score weights","As a Business administrator, I want to adjust the priority weights, so that we can tune follow-up after reviewing results.
+
+h4. Acceptance criteria
+# *Given* the weights screen, *when* I change the amount weight, *then* the queue uses the new weight from the next ranking run and the change is audit-logged.
+
+h4. Traceability
+Requirements: FR-15, NFR-12, BRULE-06
+UAT: TC-15, TC-28
+Planned: Sprint 04","High","3","4","","R2","US-20","moscow-must","r2","sprint-04","ep-04"
+"120","Story","US-21 Same-day call-back task for online submissions","As a Loan Officer, I want a call-back task for every online application with a due time, so that online applicants get human contact as fast as staff-created ones.
+
+h4. Acceptance criteria
+# *Given* an online application submitted at 10:00 on a working day, *when* it is registered, *then* a call-back task due by end of that working day is created.
+# *Given* an online application submitted at 16:30, *when* it is registered, *then* the task is due by 12:00 the next working day.
+
+h4. Traceability
+Requirements: FR-25, BRULE-09
+UAT: TC-19
+Planned: Sprint 04","High","5","6","","R2","US-21","moscow-must","r2","sprint-04","ep-06"
+"121","Story","US-22 Request an offer extension","As a Applicant, I want to ask for more time once before my offer expires, so that I do not lose the loan while I gather documents.
+
+h4. Acceptance criteria
+# *Given* an open offer on day 26, *when* I request an extension, *then* the validity is extended by 14 days and an A_Extension event is logged.
+# *Given* an offer already extended once, *when* I request another extension, *then* the request is refused with an explanation.
+
+h4. Traceability
+Requirements: FR-19, BRULE-05, DR-08
+UAT: TC-12
+Planned: Sprint 05","Medium","5","4","","R2","US-22","moscow-should","r2","sprint-05","ep-04"
+"122","Story","US-23 Daily aged-offer list for team leads","As a Team lead, I want a daily list of offers aged 20 days or more that are not returned, so that my team can act before they are cancelled.
+
+h4. Acceptance criteria
+# *Given* offers aged 19, 20 and 27 days, none returned, *when* the daily list is produced, *then* it contains the 20-day and 27-day offers only.
+
+h4. Traceability
+Requirements: FR-28
+UAT: TC-29
+Planned: Sprint 04","Medium","3","7","","R2","US-23","moscow-should","r2","sprint-04","ep-07"
+"123","Story","US-24 Guided online form with checklist","As a Applicant, I want the online form to tell me what documents I will need and check my entries, so that I can complete my application correctly.
+
+h4. Acceptance criteria
+# *Given* the online form, *when* I select New credit and loan goal Car, *then* the matching checklist is shown before I submit.
+# *Given* a mandatory field is empty, *when* I submit, *then* the form shows which field to complete and does not submit.
+
+h4. Traceability
+Requirements: FR-26, NFR-11, BRULE-07
+UAT: TC-04, TC-35
+Planned: Sprint 05","Medium","8","6","","R2","US-24","moscow-should","r2","sprint-05","ep-06"
+"124","Story","US-25 Monitor integrations and availability","As a IT operations, I want alerts when the e-signature, SMS or upload integration fails, so that we fix problems before customers notice.
+
+h4. Acceptance criteria
+# *Given* the SMS gateway returns errors for 5 minutes, *when* monitoring runs, *then* an alert is raised to the support queue.
+# *Given* the portal and e-signature journey in production, *when* the monthly report runs, *then* availability excluding planned maintenance is reported against the 99.5% target.
+
+h4. Traceability
+Requirements: NFR-15, NFR-03
+UAT: TC-33
+Planned: Sprint 05","Medium","3","8","","R2","US-25","moscow-should","r2","sprint-05","ep-08"
+"125","Story","US-26 Secure portal access to my application","As a Applicant, I want to log in securely and see my application, offers and checklist, so that I can manage my loan application online.
+
+h4. Acceptance criteria
+# *Given* a registered applicant, *when* they log in with strong authentication, *then* they see only their own applications.
+# *Given* an applicant, *when* they try to open another customer's application by URL, *then* access is denied and the attempt is logged.
+
+h4. Traceability
+Requirements: FR-07, NFR-05, NFR-11
+UAT: TC-24
+Planned: Sprint 06","High","8","2","","R3","US-26","moscow-must","r3","sprint-06","ep-02"
+"126","Story","US-27 Upload documents against the checklist","As a Applicant, I want to upload each required document in the portal, so that I do not need to post or e-mail them.
+
+h4. Acceptance criteria
+# *Given* a checklist item ""proof of income"", *when* I upload a 2 MB PDF, *then* the file is stored against that item with a document-received timestamp.
+# *Given* a 15 MB file or an .exe file, *when* I upload it, *then* it is rejected with a message on size or type.
+
+h4. Traceability
+Requirements: FR-07, NFR-01, DR-03
+UAT: TC-01, TC-23
+Planned: Sprint 06","High","13","2","","R3","US-27","moscow-must","r3","sprint-06","ep-02"
+"127","Story","US-28 Scan uploads for malware","As a IT security, I want every upload scanned for malware before anyone opens it, so that the portal is not a route for attacks.
+
+h4. Acceptance criteria
+# *Given* an upload containing a test malware signature, *when* it is scanned, *then* it is quarantined, the customer is told to upload again, and security is alerted.
+
+h4. Traceability
+Requirements: NFR-05
+UAT: TC-23
+Planned: Sprint 07","High","5","8","","R3","US-28","moscow-must","r3","sprint-07","ep-08"
+"128","Story","US-29 Automated completeness pre-check","As a Validator, I want only complete files in my validation queue, so that I stop re-reading files that cannot be decided.
+
+h4. Acceptance criteria
+# *Given* a returned offer with all mandatory items uploaded, *when* the pre-check runs, *then* the file enters the validation queue within 1 minute.
+# *Given* a returned offer missing ""bank statement"", *when* the pre-check runs, *then* the file does not enter the queue and the missing-items list is sent.
+
+h4. Traceability
+Requirements: FR-08, NFR-02, BRULE-12
+UAT: TC-01, TC-05
+Planned: Sprint 07","High","8","2","","R3","US-29","moscow-must","r3","sprint-07","ep-02"
+"129","Story","US-30 Team lead override of the pre-check","As a Team lead, I want to send an incomplete file to validation with a reason, so that exceptions can be handled.
+
+h4. Acceptance criteria
+# *Given* a file held by the pre-check, *when* I override with a reason, *then* it enters the validation queue and the override, reason and my ID are logged.
+
+h4. Traceability
+Requirements: FR-08, BRULE-12
+UAT: TC-22
+Planned: Sprint 08","Medium","3","2","","R3","US-30","moscow-should","r3","sprint-08","ep-02"
+"130","Story","US-31 Reject a document with a reason","As a Validator, I want to reject an unusable document with a reason, so that the customer knows what to send instead.
+
+h4. Acceptance criteria
+# *Given* an uploaded payslip that is illegible, *when* I reject it with reason ""illegible"", *then* the item returns to the missing-items list with that reason.
+
+h4. Traceability
+Requirements: FR-09, BRULE-14, DR-03
+UAT: TC-06
+Planned: Sprint 07","High","5","2","","R3","US-31","moscow-must","r3","sprint-07","ep-02"
+"131","Story","US-32 Show the missing-items list to the customer","As a Applicant, I want to see exactly what is still missing and why, so that I can fix it in one go.
+
+h4. Acceptance criteria
+# *Given* a file with two missing items, *when* the list is generated, *then* the customer gets a notification and sees both items with plain-language guidance in the portal.
+# *Given* the customer uploads both items, *when* the pre-check runs again, *then* the list is cleared and the file goes to validation.
+
+h4. Traceability
+Requirements: FR-11, NFR-11
+UAT: TC-05, TC-06, TC-31
+Planned: Sprint 07","High","5","3","","R3","US-32","moscow-must","r3","sprint-07","ep-03"
+"132","Story","US-33 Contact-center view of status and missing items","As a Contact center agent, I want to see the application status, open offers and missing items, so that I can answer the customer on the first call.
+
+h4. Acceptance criteria
+# *Given* an agent with contact-center role, *when* they search an application, *then* they see status, offers and missing items, read-only.
+
+h4. Traceability
+Requirements: FR-12
+UAT: TC-25
+Planned: Sprint 10","Medium","5","3","","R3","US-33","moscow-should","r3","sprint-10","ep-03"
+"133","Story","US-34 Assign a named case owner","As a Head of Consumer Lending, I want every case to have one named owner and one named validator, so that handoffs and re-reading are reduced.
+
+h4. Acceptance criteria
+# *Given* an application completed by Loan Officer A, *when* it is completed, *then* A is recorded as case owner.
+# *Given* first validation of a file by Validator B, *when* validation starts, *then* B is recorded as validator owner.
+
+h4. Traceability
+Requirements: FR-22, BRULE-08, DR-09
+UAT: TC-01, TC-20
+Planned: Sprint 08","High","8","5","","R3","US-34","moscow-must","r3","sprint-08","ep-05"
+"134","Story","US-35 Route work items to the case owner","As a Validator, I want later work on my cases to come to me, so that I keep the context of the file.
+
+h4. Acceptance criteria
+# *Given* a case owned by Validator B, *when* the customer uploads a missing item, *then* the re-validation task goes to B's queue.
+
+h4. Traceability
+Requirements: FR-22, BRULE-08
+UAT: TC-20
+Planned: Sprint 08","High","5","5","","R3","US-35","moscow-must","r3","sprint-08","ep-05"
+"135","Story","US-36 Reassign a case with a reason","As a Team lead, I want to reassign a case when the owner is away, so that cases do not wait for an absent owner.
+
+h4. Acceptance criteria
+# *Given* an owner marked absent for more than one working day, *when* the next working day starts, *then* I am prompted to reassign their open cases.
+# *Given* a reassignment, *when* I save it, *then* a reason is required and the history is kept.
+
+h4. Traceability
+Requirements: FR-23, BRULE-08, DR-09
+UAT: TC-21
+Planned: Sprint 10","Medium","5","5","","R3","US-36","moscow-should","r3","sprint-10","ep-05"
+"136","Story","US-37 Workload-based allocation of validation cases","As a Team lead, I want new validation cases allocated to the least-loaded validator, so that queues stay balanced.
+
+h4. Acceptance criteria
+# *Given* validators with 12, 8 and 15 open cases in the skill group, *when* a new case arrives, *then* it is allocated to the validator with 8.
+
+h4. Traceability
+Requirements: FR-24, BRULE-08
+UAT: TC-36
+Planned: Sprint 10","Low","8","5","","R3","US-37","moscow-could","r3","sprint-10","ep-05"
+"137","Story","US-38 Fraud hold","As a Fraud analyst, I want a fraud flag to stop approval and acceptance reminders until I clear it, so that speed improvements never bypass the fraud control.
+
+h4. Acceptance criteria
+# *Given* a file flagged for fraud, *when* a validator tries to approve it, *then* approval is blocked with message ""fraud hold"".
+# *Given* a flagged file, *when* a reminder is due, *then* no acceptance reminder is sent and the customer sees ""under review"".
+# *Given* a flagged file, *when* the customer uploads a document, *then* the upload is routed to the fraud team.
+
+h4. Traceability
+Requirements: FR-30, BRULE-11, BRULE-13
+UAT: TC-18
+Planned: Sprint 08","High","8","7","","R3","US-38","moscow-must","r3","sprint-08","ep-07"
+"138","Story","US-39 KPI dashboard","As a Head of Consumer Lending, I want a daily dashboard of KPI-01 to KPI-09, so that I can see whether the changes work.
+
+h4. Acceptance criteria
+# *Given* the dashboard after the nightly refresh, *when* I filter on Online form and New credit, *then* all KPIs recalculate using the definitions in doc 05.
+# *Given* the same data in the test environment, *when* KPIs are compared with the reference calculation, *then* they match to 0.1 percentage points.
+
+h4. Traceability
+Requirements: FR-27, DR-12
+UAT: TC-26
+Planned: Sprint 09","High","8","7","","R3","US-39","moscow-must","r3","sprint-09","ep-07"
+"139","Story","US-40 Audit trail for all new actions","As a Internal auditor, I want every new action recorded with who, what and when, unalterable, so that decisions and changes can be audited.
+
+h4. Acceptance criteria
+# *Given* any upload, rejection, reminder, call outcome, extension, reassignment or decision, *when* it happens, *then* an audit record with user, timestamp, action and before/after values is written.
+# *Given* an audit record, *when* a user tries to edit it, *then* the edit is not possible.
+
+h4. Traceability
+Requirements: NFR-06
+UAT: TC-27
+Planned: Sprint 09","High","5","8","","R3","US-40","moscow-must","r3","sprint-09","ep-08"
+"140","Story","US-41 Performance and load test","As a IT / Product Owner, I want the portal and pre-check tested at twice the 2016 peak volume, so that the service holds up at peak.
+
+h4. Acceptance criteria
+# *Given* a load of 6,170 applications per month and 1,120 returns per week, *when* the load test runs, *then* portal p95 response is under 2 seconds and pre-check under 1 minute.
+
+h4. Traceability
+Requirements: NFR-01, NFR-02, NFR-04
+UAT: TC-30
+Planned: Sprint 09","High","5","8","","R3","US-41","moscow-must","r3","sprint-09","ep-08"
+"141","Story","US-42 Accessibility audit and fixes","As a Applicant with a disability, I want the portal to work with assistive technology, so that I can apply independently.
+
+h4. Acceptance criteria
+# *Given* the portal, *when* an accessibility audit is run, *then* no WCAG 2.1 AA failures remain open.
+
+h4. Traceability
+Requirements: NFR-10
+UAT: TC-31
+Planned: Sprint 09","High","5","8","","R3","US-42","moscow-must","r3","sprint-09","ep-08"
+"142","Story","US-43 DPIA and retention rules","As a Compliance Officer, I want a completed DPIA and retention rules for documents and contact logs, so that the portal meets GDPR.
+
+h4. Acceptance criteria
+# *Given* the R3 scope, *when* the DPIA is reviewed, *then* it is signed off before go-live.
+# *Given* a cancelled application past its retention period, *when* the retention job runs, *then* its documents are deleted and the deletion is logged.
+
+h4. Traceability
+Requirements: NFR-07, DR-13
+UAT: TC-32
+Planned: Sprint 06","High","3","8","","R3","US-43","moscow-must","r3","sprint-06","ep-08"
+"143","Story","US-44 Disaster-recovery test","As a IT operations, I want a tested recovery of the portal and document store, so that we can recover within the agreed time.
+
+h4. Acceptance criteria
+# *Given* a simulated outage, *when* recovery is executed, *then* service is restored within 4 hours with at most 1 hour of data loss.
+
+h4. Traceability
+Requirements: NFR-14
+UAT: TC-34
+Planned: Sprint 10","Medium","3","8","","R3","US-44","moscow-should","r3","sprint-10","ep-08"

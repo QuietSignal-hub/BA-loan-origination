@@ -1,0 +1,7 @@
+metric,value
+staff_users_with_work_sessions,148.0
+do_loan_officer_work,125.0
+do_validator_work,137.0
+do_both_lo_and_validator,114.0
+pct_do_both,77.0
+do_fraud_work,55.0

@@ -1,0 +1,8 @@
+metric,value
+median_staff_per_case,6.0
+mean_staff_per_case,6.23
+median_handoffs_per_case,5.0
+mean_handoffs_per_case,5.9
+p90_handoffs_per_case,11.0
+work_session_handoffs_total,162469.0
+work_session_handoffs_per_case,5.17

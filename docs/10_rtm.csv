@@ -1,0 +1,72 @@
+objective,business_req,requirement,requirement_type,priority,release,story,test_cases
+OBJ-04,BR-03,FR-01,Functional,M,R1,US-01,"TC-01, TC-02"
+OBJ-04,BR-03,FR-02,Functional,M,R2,US-16,"TC-01, TC-17"
+OBJ-04,BR-03,FR-02,Functional,M,R2,US-17,"TC-17, TC-33"
+OBJ-04,BR-05,FR-03,Functional,M,R2,US-18,TC-08
+Constraint,BR-09,FR-04,Functional,M,R1,US-03,TC-03
+OBJ-04,BR-03,FR-05,Functional,S,R1,US-02,TC-02
+OBJ-03,BR-04,FR-06,Functional,M,R1,US-04,"TC-01, TC-04, TC-28"
+OBJ-03,BR-04,FR-07,Functional,M,R3,US-26,TC-24
+OBJ-03,BR-04,FR-07,Functional,M,R3,US-27,"TC-01, TC-23"
+OBJ-03,BR-04,FR-08,Functional,M,R3,US-29,"TC-01, TC-05"
+OBJ-03,BR-04,FR-08,Functional,M,R3,US-30,TC-22
+OBJ-05,BR-06,FR-08,Functional,M,R3,US-29,"TC-01, TC-05"
+OBJ-05,BR-06,FR-08,Functional,M,R3,US-30,TC-22
+OBJ-03,BR-04,FR-09,Functional,M,R3,US-31,TC-06
+All,BR-08,FR-10,Functional,M,R1,US-05,"TC-05, TC-07"
+OBJ-03,BR-04,FR-11,Functional,M,R3,US-32,"TC-05, TC-06, TC-31"
+OBJ-05,BR-06,FR-12,Functional,S,R3,US-33,TC-25
+OBJ-01,BR-01,FR-13,Functional,M,R1,US-06,"TC-08, TC-09"
+OBJ-01,BR-01,FR-13,Functional,M,R1,US-07,"TC-10, TC-13"
+OBJ-02,BR-02,FR-13,Functional,M,R1,US-06,"TC-08, TC-09"
+OBJ-02,BR-02,FR-13,Functional,M,R1,US-07,"TC-10, TC-13"
+OBJ-02,BR-02,FR-14,Functional,S,R2,US-15,TC-16
+OBJ-01,BR-01,FR-15,Functional,M,R2,US-19,TC-15
+OBJ-01,BR-01,FR-15,Functional,M,R2,US-20,"TC-15, TC-28"
+OBJ-02,BR-02,FR-15,Functional,M,R2,US-19,TC-15
+OBJ-02,BR-02,FR-15,Functional,M,R2,US-20,"TC-15, TC-28"
+OBJ-02,BR-02,FR-16,Functional,M,R1,US-08,TC-14
+All,BR-08,FR-17,Functional,M,R1,US-09,TC-14
+OBJ-02,BR-02,FR-18,Functional,M,R1,US-10,TC-11
+OBJ-02,BR-02,FR-19,Functional,S,R2,US-22,TC-12
+OBJ-02,BR-02,FR-20,Functional,M,R1,US-11,"TC-11, TC-28"
+All,BR-08,FR-21,Functional,M,R1,US-12,"TC-11, TC-13"
+OBJ-04,BR-05,FR-22,Functional,M,R3,US-34,"TC-01, TC-20"
+OBJ-04,BR-05,FR-22,Functional,M,R3,US-35,TC-20
+OBJ-05,BR-06,FR-22,Functional,M,R3,US-34,"TC-01, TC-20"
+OBJ-05,BR-06,FR-22,Functional,M,R3,US-35,TC-20
+OBJ-04,BR-05,FR-23,Functional,S,R3,US-36,TC-21
+OBJ-04,BR-05,FR-24,Functional,C,R3,US-37,TC-36
+OBJ-01,BR-01,FR-25,Functional,M,R2,US-21,TC-19
+OBJ-01,BR-07,FR-25,Functional,M,R2,US-21,TC-19
+OBJ-03,BR-04,FR-26,Functional,S,R2,US-24,"TC-04, TC-35"
+OBJ-01,BR-07,FR-26,Functional,S,R2,US-24,"TC-04, TC-35"
+All,BR-08,FR-27,Functional,M,R3,US-39,TC-26
+OBJ-02,BR-02,FR-28,Functional,S,R2,US-23,TC-29
+All,BR-08,FR-29,Functional,M,R1,US-13,"TC-09, TC-26"
+Constraint,BR-09,FR-30,Functional,M,R3,US-38,TC-18
+BR-09 / all,All,NFR-01,Non-functional (Performance),M,R3,US-27,"TC-01, TC-23"
+BR-09 / all,All,NFR-01,Non-functional (Performance),M,R3,US-41,TC-30
+BR-09 / all,All,NFR-02,Non-functional (Performance),M,R3,US-29,"TC-01, TC-05"
+BR-09 / all,All,NFR-02,Non-functional (Performance),M,R3,US-41,TC-30
+BR-09 / all,All,NFR-03,Non-functional (Availability),M,R2,US-25,TC-33
+BR-09 / all,All,NFR-04,Non-functional (Scalability),M,R3,US-41,TC-30
+BR-09 / all,BR-09,NFR-05,Non-functional (Security),M,R2,US-16,"TC-01, TC-17"
+BR-09 / all,BR-09,NFR-05,Non-functional (Security),M,R3,US-26,TC-24
+BR-09 / all,BR-09,NFR-05,Non-functional (Security),M,R3,US-28,TC-23
+BR-09 / all,BR-09,NFR-06,Non-functional (Audit trail),M,R3,US-40,TC-27
+BR-09 / all,BR-09,NFR-07,Non-functional (Data privacy),M,R3,US-43,TC-32
+BR-09 / all,BR-09,NFR-08,Non-functional (Consent),M,R2,US-14,TC-16
+BR-09 / all,BR-09,NFR-09,Non-functional (Regulatory),M,R1,US-03,TC-03
+BR-09 / all,BR-09,NFR-09,Non-functional (Regulatory),M,R2,US-16,"TC-01, TC-17"
+BR-09 / all,All,NFR-10,Non-functional (Accessibility),M,R3,US-42,TC-31
+BR-09 / all,All,NFR-11,Non-functional (Usability),M,R2,US-24,"TC-04, TC-35"
+BR-09 / all,All,NFR-11,Non-functional (Usability),M,R3,US-26,TC-24
+BR-09 / all,All,NFR-11,Non-functional (Usability),M,R3,US-32,"TC-05, TC-06, TC-31"
+BR-09 / all,All,NFR-12,Non-functional (Configurability),M,R1,US-04,"TC-01, TC-04, TC-28"
+BR-09 / all,All,NFR-12,Non-functional (Configurability),M,R1,US-11,"TC-11, TC-28"
+BR-09 / all,All,NFR-12,Non-functional (Configurability),M,R2,US-20,"TC-15, TC-28"
+BR-09 / all,All,NFR-13,Non-functional (Data quality),M,R1,US-13,"TC-09, TC-26"
+BR-09 / all,All,NFR-14,Non-functional (Resilience),M,R3,US-44,TC-34
+BR-09 / all,All,NFR-15,Non-functional (Supportability),M,R2,US-17,"TC-17, TC-33"
+BR-09 / all,All,NFR-15,Non-functional (Supportability),M,R2,US-25,TC-33

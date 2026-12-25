@@ -1,0 +1,5 @@
+incomplete_loops,cases,median_cycle_days_all,median_cycle_days_accepted,p90_cycle_days_accepted,median_validation_phase_days,pct_validation_phase_waiting_docs,mean_staff_work_min,mean_touches,pct_accepted,pct_cancelled,pct_denied
+0,6867,11.96,11.14,21.25,1.99,0.0,40.2,6.0,66.7,0.9,32.4
+1,9298,14.88,14.58,29.72,5.05,59.4,52.8,9.4,82.4,6.8,10.8
+2,3952,19.84,19.54,38.94,8.09,69.2,70.7,13.6,87.8,5.7,6.4
+3+,1708,25.64,25.41,48.72,13.81,74.1,103.1,19.7,88.4,5.7,5.9

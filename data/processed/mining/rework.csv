@@ -1,0 +1,9 @@
+item,measure,cases_with_item,cases_repeated,pct_of_all_cases_repeated,max_per_case,mean_when_present
+A_Incomplete,events per case,15003,5686,18.0,7,1.54
+A_Validating,events per case,21870,11669,37.0,8,1.77
+O_Create Offer,events per case,31509,8559,27.2,10,1.36
+O_Sent (mail and online),events per case,31050,6834,21.7,10,1.28
+W_Validate application,staff work sessions per case,21870,16119,51.2,28,3.33
+W_Call incomplete files,staff work sessions per case,15003,14564,46.2,45,4.15
+W_Complete application,staff work sessions per case,29646,11849,37.6,55,1.76
+W_Call after offers,staff work sessions per case,31362,25142,79.8,31,1.93
